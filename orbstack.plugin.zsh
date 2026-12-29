@@ -6,7 +6,7 @@
 # @version: 0.1.1
 # @license: MIT AND Apache-2.0
 #
-# ### Public Variables
+# ### Variables
 #
 # * `ORB_HOME`; if set it does something magical.
 #
